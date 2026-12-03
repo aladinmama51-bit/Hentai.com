@@ -1,5 +1,5 @@
 {
-	"author": ["MahMUD"],
+	"author": ["ARK"],
 	"facebookAccount": {
 		"email": "",
 		"password": "",
@@ -63,7 +63,7 @@
 		"socket": {
 			"enable": true,
 			"channelName": "uptime",
-			"verifyToken": ""
+			"verifyToken": "01918302615asd"
 		}
 	},
 	"autoRestart": {
